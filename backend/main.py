@@ -1228,4 +1228,6 @@ def signer_pubkey(did: str):
 def signer_sign(body: SignIn, request: Request):
     require_local(request)
     from . import signer as _signer
+import utils.transport
+import utils.session
     return _signer.sign_for(body.did, body.payload)
